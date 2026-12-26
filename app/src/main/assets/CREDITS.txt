@@ -1,0 +1,5 @@
+Unofficial GTNH Daily reader. Organization avatar © GTNewHorizons https://github.com/GTNewHorizons
+English to Chinese translation: Helsinki-NLP OPUS-MT en-zh, Apache 2.0, https://huggingface.co/Helsinki-NLP/opus-mt-en-zh
+ONNX export and quantization: Xenova https://huggingface.co/Xenova/opus-mt-en-zh
+The ONNX files are unmodified. The token dictionary is adapted from tokenizer.json for local inference.
+Microsoft ONNX Runtime 1.22.0, MIT. See ORT-LICENSE and ThirdPartyNotices.txt.

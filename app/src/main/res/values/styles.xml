@@ -1,0 +1,19 @@
+<resources>
+<color name="icon_plate">#101925</color>
+<style name="App" parent="android:style/Theme.Material.NoActionBar">
+    <item name="android:fontFamily">sans</item>
+    <item name="android:colorAccent">#FFAF62</item>
+    <item name="android:windowBackground">#10151C</item>
+    <item name="android:statusBarColor">#10151C</item>
+    <item name="android:navigationBarColor">#10151C</item>
+    <item name="android:windowActionModeOverlay">true</item>
+</style>
+<style name="Day" parent="android:style/Theme.Material.Light.NoActionBar">
+  <item name="android:colorAccent">#A3490B</item>
+  <item name="android:windowBackground">#F5F3EF</item>
+  <item name="android:statusBarColor">#F5F3EF</item>
+  <item name="android:navigationBarColor">#F5F3EF</item>
+  <item name="android:windowLightStatusBar">true</item>
+  <item name="android:windowLightNavigationBar">true</item>
+</style>
+</resources>
